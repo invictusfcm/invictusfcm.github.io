@@ -295,5 +295,14 @@
     "opponent_total_goals": 178,
     "result": "loss",
     "status": "complete"
+  },
+  "2026-11-29_legend_kings_fc": {
+    "date": "2026-11-29",
+    "timestamp": 1795920110292,
+    "opponent_league": "Legend Kings FC",
+    "our_total_goals": 108,
+    "opponent_total_goals": 101,
+    "result": "win",
+    "status": "complete"
   }
 }
