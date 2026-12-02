@@ -304,5 +304,14 @@
     "opponent_total_goals": 101,
     "result": "win",
     "status": "complete"
+  },
+  "2026-12-01_rivals_fc": {
+    "date": "2026-12-01",
+    "timestamp": 1796156507144,
+    "opponent_league": "RIVALS FC",
+    "our_total_goals": 131,
+    "opponent_total_goals": 220,
+    "result": "loss",
+    "status": "complete"
   }
 }
