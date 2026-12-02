@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 942,
-    "total_matches": 33,
-    "average_goals": 28.5,
-    "last_tournament_date": "2026-11-29",
+    "total_goals": 966,
+    "total_matches": 34,
+    "average_goals": 28.4,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-29_legend_kings_fc",
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 702,
-    "total_matches": 29,
-    "average_goals": 24.2,
-    "last_tournament_date": "2026-11-29",
+    "total_goals": 724,
+    "total_matches": 30,
+    "average_goals": 24.1,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-29_legend_kings_fc",
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -205,13 +205,13 @@
   },
   "mike": {
     "display_name": "Mike",
-    "total_goals": 490,
-    "total_matches": 25,
-    "average_goals": 19.6,
-    "last_tournament_date": "2026-11-25",
+    "total_goals": 514,
+    "total_matches": 26,
+    "average_goals": 19.8,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-11-25_warriors_romania",
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -788,12 +788,12 @@
   "l1onchik": {
     "display_name": "L1onchik",
     "total_goals": 137,
-    "total_matches": 11,
-    "average_goals": 12.5,
-    "last_tournament_date": "2026-11-28",
+    "total_matches": 12,
+    "average_goals": 11.4,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-28_it_s_1am",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -1652,12 +1652,12 @@
   "oxytraa": {
     "display_name": "oxytraa",
     "total_goals": 125,
-    "total_matches": 12,
-    "average_goals": 10.4,
-    "last_tournament_date": "2026-11-28",
+    "total_matches": 13,
+    "average_goals": 9.6,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-28_it_s_1am",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -2053,13 +2053,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 164,
-    "total_matches": 8,
-    "average_goals": 20.5,
-    "last_tournament_date": "2026-11-28",
+    "total_goals": 197,
+    "total_matches": 9,
+    "average_goals": 21.9,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-11-28_it_s_1am",
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -2149,13 +2149,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 217,
-    "total_matches": 10,
-    "average_goals": 21.7,
-    "last_tournament_date": "2026-11-29",
+    "total_goals": 245,
+    "total_matches": 11,
+    "average_goals": 22.3,
+    "last_tournament_date": "2026-12-01",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-29_legend_kings_fc",
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
       "flagged_for_review": false
     }
   },
@@ -2550,5 +2550,17 @@
     },
     "status": "inactive",
     "status_updated_at": "2026-11-27T00:48:39.695Z"
+  },
+  "сп_айк": {
+    "display_name": "сп_айк",
+    "total_goals": 0,
+    "total_matches": 1,
+    "average_goals": 0,
+    "last_tournament_date": "2026-12-01",
+    "eligibility_streak": {
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "flagged_for_review": false
+    }
   }
 }
