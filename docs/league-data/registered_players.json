@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T14:31:41.094Z",
+  "lastUpdated": "2026-12-02T19:39:31.138Z",
   "registrations": {
     "doxibero": {
       "player_id": "doxibero",
@@ -167,6 +167,6 @@
   "fcm_intel": {
     "postedCodes": [],
     "postedPlayers": [],
-    "lastChecked": "2026-12-02T14:29:37.520Z"
+    "lastChecked": "2026-12-02T19:39:31.138Z"
   }
 }
