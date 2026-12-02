@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 966,
-    "total_matches": 34,
+    "total_goals": 993,
+    "total_matches": 35,
     "average_goals": 28.4,
-    "last_tournament_date": "2026-12-01",
+    "last_tournament_date": "2026-12-02",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "last_evaluated_tournament_id": "2026-12-02_los_crack",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 724,
-    "total_matches": 30,
+    "total_goals": 748,
+    "total_matches": 31,
     "average_goals": 24.1,
-    "last_tournament_date": "2026-12-01",
+    "last_tournament_date": "2026-12-02",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "last_evaluated_tournament_id": "2026-12-02_los_crack",
       "flagged_for_review": false
     }
   },
@@ -2053,13 +2053,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 197,
-    "total_matches": 9,
-    "average_goals": 21.9,
-    "last_tournament_date": "2026-12-01",
+    "total_goals": 229,
+    "total_matches": 10,
+    "average_goals": 22.9,
+    "last_tournament_date": "2026-12-02",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "last_evaluated_tournament_id": "2026-12-02_los_crack",
       "flagged_for_review": false
     }
   },
@@ -2149,13 +2149,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 245,
-    "total_matches": 11,
+    "total_goals": 267,
+    "total_matches": 12,
     "average_goals": 22.3,
-    "last_tournament_date": "2026-12-01",
+    "last_tournament_date": "2026-12-02",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "last_evaluated_tournament_id": "2026-12-02_los_crack",
       "flagged_for_review": false
     }
   },
