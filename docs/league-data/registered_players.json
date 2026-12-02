@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T14:29:37.520Z",
+  "lastUpdated": "2026-12-02T14:31:41.094Z",
   "registrations": {
     "doxibero": {
       "player_id": "doxibero",
@@ -142,6 +142,17 @@
       "role": "Owner",
       "is_new_member": false,
       "registered_at": "2026-09-08T20:00:00.000Z"
+    },
+    "member_don_carlo": {
+      "player_id": "member_don_carlo",
+      "display_name": "DON_CARLO",
+      "in_game_name": "DON_CARLO",
+      "uid": null,
+      "telegram_id": 9148350723,
+      "telegram_username": "Nnnvvblll",
+      "telegram_name": "..",
+      "is_new_member": true,
+      "registered_at": "2026-12-02T14:31:41.094Z"
     }
   },
   "current_checkin": {
