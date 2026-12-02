@@ -313,5 +313,14 @@
     "opponent_total_goals": 220,
     "result": "loss",
     "status": "complete"
+  },
+  "2026-12-02_los_crack": {
+    "date": "2026-12-02",
+    "timestamp": 1796170959875,
+    "opponent_league": "LOS CRACK",
+    "our_total_goals": 105,
+    "opponent_total_goals": 74,
+    "result": "win",
+    "status": "complete"
   }
 }
