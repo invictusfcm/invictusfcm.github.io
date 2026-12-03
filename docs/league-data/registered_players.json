@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T02:46:39.848Z",
+  "lastUpdated": "2026-12-03T02:53:29.283Z",
   "registrations": {
     "doxibero": {
       "player_id": "doxibero",
@@ -153,6 +153,17 @@
       "telegram_name": "..",
       "is_new_member": true,
       "registered_at": "2026-12-02T14:31:41.094Z"
+    },
+    "member_642769989727809536": {
+      "player_id": "member_642769989727809536",
+      "display_name": "642769989727809536",
+      "in_game_name": "642769989727809536",
+      "uid": null,
+      "telegram_id": 8699587698,
+      "telegram_username": "",
+      "telegram_name": "N",
+      "is_new_member": true,
+      "registered_at": "2026-12-03T02:53:29.283Z"
     }
   },
   "current_checkin": {
