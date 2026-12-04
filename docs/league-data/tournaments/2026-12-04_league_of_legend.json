@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-04_league_of_legend",
+  "tournament_id": "2026-12-04_league_of_legend",
+  "date": "2026-12-04",
+  "timestamp": 1796373895543,
+  "opponent_league": "League of Legend",
+  "our_total_goals": 107,
+  "opponent_total_goals": 86,
+  "result": "win",
+  "status": "complete",
+  "total_turns_played": 12,
+  "max_possible_turns": 12,
+  "matches": [
+    {
+      "board_order": 1,
+      "player_id": "villain1380",
+      "player_display_name": "Villain1380",
+      "ovr": 129,
+      "goals_for": 32,
+      "turns_played": 3
+    },
+    {
+      "board_order": 2,
+      "player_id": "arnur",
+      "player_display_name": "Arnur",
+      "ovr": 127,
+      "goals_for": 22,
+      "turns_played": 3
+    },
+    {
+      "board_order": 3,
+      "player_id": "mohamed_osama",
+      "player_display_name": "Mohamed_Osama",
+      "ovr": 127,
+      "goals_for": 26,
+      "turns_played": 3
+    },
+    {
+      "board_order": 4,
+      "player_id": "roxtover",
+      "player_display_name": "ROXTOVER",
+      "ovr": 126,
+      "goals_for": 27,
+      "turns_played": 3
+    }
+  ]
+}
