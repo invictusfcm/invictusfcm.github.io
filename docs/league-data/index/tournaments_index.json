@@ -322,5 +322,14 @@
     "opponent_total_goals": 74,
     "result": "win",
     "status": "complete"
+  },
+  "2026-12-03_russkie_medvedi": {
+    "date": "2026-12-03",
+    "timestamp": 1796299200000,
+    "opponent_league": "Русские медведи",
+    "our_total_goals": 169,
+    "opponent_total_goals": 226,
+    "result": "loss",
+    "status": "complete"
   }
 }
