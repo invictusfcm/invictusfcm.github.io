@@ -1,0 +1,271 @@
+{
+  "id": "2026-12-03_russkie_medvedi",
+  "tournament_id": "2026-12-03_russkie_medvedi",
+  "date": "2026-12-03",
+  "timestamp": 1796299200000,
+  "opponent_league": "Русские медведи",
+  "our_total_goals": 169,
+  "opponent_total_goals": 226,
+  "result": "loss",
+  "status": "complete",
+  "total_turns_played": 66,
+  "max_possible_turns": 96,
+  "matches": [
+    {
+      "board_order": 1,
+      "player_id": "villain1380",
+      "player_display_name": "Villain1380",
+      "ovr": 129,
+      "goals_for": 31,
+      "turns_played": 3
+    },
+    {
+      "board_order": 2,
+      "player_id": "l1onchik",
+      "player_display_name": "L1onchik",
+      "ovr": 128,
+      "goals_for": 24,
+      "turns_played": 3
+    },
+    {
+      "board_order": 3,
+      "player_id": "islam",
+      "player_display_name": "Islam",
+      "ovr": 127,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 4,
+      "player_id": "yyyy",
+      "player_display_name": "YYYY",
+      "ovr": 127,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 5,
+      "player_id": "fcbarcelona",
+      "player_display_name": "FCBarcelona",
+      "ovr": 127,
+      "goals_for": 24,
+      "turns_played": 3
+    },
+    {
+      "board_order": 6,
+      "player_id": "mike",
+      "player_display_name": "Mike",
+      "ovr": 127,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 7,
+      "player_id": "mohamed_osama",
+      "player_display_name": "Mohamed_Osama",
+      "ovr": 127,
+      "goals_for": 27,
+      "turns_played": 3
+    },
+    {
+      "board_order": 8,
+      "player_id": "arnur",
+      "player_display_name": "Arnur",
+      "ovr": 127,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 9,
+      "player_id": "oxytraa",
+      "player_display_name": "oxytraa",
+      "ovr": 126,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 10,
+      "player_id": "roxtover",
+      "player_display_name": "ROXTOVER",
+      "ovr": 126,
+      "goals_for": 42,
+      "turns_played": 3
+    },
+    {
+      "board_order": 11,
+      "player_id": "rmdrd",
+      "player_display_name": "Rmdrd",
+      "ovr": 125,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 12,
+      "player_id": "fanzzz",
+      "player_display_name": "fanzzz",
+      "ovr": 125,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 13,
+      "player_id": "cliking",
+      "player_display_name": "cliking",
+      "ovr": 125,
+      "goals_for": 21,
+      "turns_played": 3
+    },
+    {
+      "board_order": 14,
+      "player_id": "jasur404",
+      "player_display_name": "Jasur404",
+      "ovr": 125,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 15,
+      "player_id": "elbrunos_gt",
+      "player_display_name": "ElBrunos-GT",
+      "ovr": 125,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 16,
+      "player_id": "karupuk_ovthr",
+      "player_display_name": "karupuk_OvThr",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 17,
+      "player_id": "athmadrid",
+      "player_display_name": "Athmadrid",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 18,
+      "player_id": "ronaldo",
+      "player_display_name": "Ronaldo",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 19,
+      "player_id": "huycuteoo",
+      "player_display_name": "Huycuteoo",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 20,
+      "player_id": "xzr7",
+      "player_display_name": "xzr7",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 21,
+      "player_id": "speedumar_yt",
+      "player_display_name": "SpeedUmar_YT",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 22,
+      "player_id": "uzb_tt",
+      "player_display_name": "UZB_tt",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 23,
+      "player_id": "kingln14",
+      "player_display_name": "KINGLN14",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 24,
+      "player_id": "bux",
+      "player_display_name": "BUX",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 25,
+      "player_id": "nash_miwiq",
+      "player_display_name": "Nash_Miwiq",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 26,
+      "player_id": "nyerepo",
+      "player_display_name": "nyerepo",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 27,
+      "player_id": "koustubhhfc",
+      "player_display_name": "KoustubhhFC",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 28,
+      "player_id": "fcztk",
+      "player_display_name": "fcZTK",
+      "ovr": 124,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 29,
+      "player_id": "waseem",
+      "player_display_name": "WASEEM",
+      "ovr": 123,
+      "goals_for": 0,
+      "turns_played": 0
+    },
+    {
+      "board_order": 30,
+      "player_id": "nemza",
+      "player_display_name": "nemza",
+      "ovr": 123,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 31,
+      "player_id": "т7ошпл",
+      "player_display_name": "т7ошпл",
+      "ovr": 123,
+      "goals_for": 0,
+      "turns_played": 3
+    },
+    {
+      "board_order": 32,
+      "player_id": "asyrt",
+      "player_display_name": "ASYRT",
+      "ovr": 123,
+      "goals_for": 0,
+      "turns_played": 0
+    }
+  ]
+}
