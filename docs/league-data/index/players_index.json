@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1035,
-    "total_matches": 36,
-    "average_goals": 28.8,
-    "last_tournament_date": "2026-12-03",
+    "total_goals": 1062,
+    "total_matches": 37,
+    "average_goals": 28.7,
+    "last_tournament_date": "2026-12-04",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 775,
-    "total_matches": 32,
-    "average_goals": 24.2,
-    "last_tournament_date": "2026-12-03",
+    "total_goals": 801,
+    "total_matches": 33,
+    "average_goals": 24.3,
+    "last_tournament_date": "2026-12-04",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
       "flagged_for_review": false
     }
   },
@@ -2051,13 +2051,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 260,
-    "total_matches": 11,
-    "average_goals": 23.6,
-    "last_tournament_date": "2026-12-03",
+    "total_goals": 292,
+    "total_matches": 12,
+    "average_goals": 24.3,
+    "last_tournament_date": "2026-12-04",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 267,
-    "total_matches": 13,
-    "average_goals": 20.5,
-    "last_tournament_date": "2026-12-03",
+    "total_goals": 289,
+    "total_matches": 14,
+    "average_goals": 20.6,
+    "last_tournament_date": "2026-12-04",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
       "flagged_for_review": false
     }
   },
