@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1062,
-    "total_matches": 37,
-    "average_goals": 28.7,
-    "last_tournament_date": "2026-12-04",
+    "total_goals": 1097,
+    "total_matches": 38,
+    "average_goals": 28.9,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 801,
-    "total_matches": 33,
+    "total_goals": 826,
+    "total_matches": 34,
     "average_goals": 24.3,
-    "last_tournament_date": "2026-12-04",
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -206,12 +206,12 @@
   "mike": {
     "display_name": "Mike",
     "total_goals": 514,
-    "total_matches": 27,
-    "average_goals": 19,
-    "last_tournament_date": "2026-12-03",
+    "total_matches": 28,
+    "average_goals": 18.4,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "current_fail_streak": 2,
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -787,13 +787,13 @@
   },
   "l1onchik": {
     "display_name": "L1onchik",
-    "total_goals": 161,
-    "total_matches": 13,
-    "average_goals": 12.4,
-    "last_tournament_date": "2026-12-03",
+    "total_goals": 194,
+    "total_matches": 14,
+    "average_goals": 13.9,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -1652,13 +1652,13 @@
   "oxytraa": {
     "display_name": "oxytraa",
     "total_goals": 125,
-    "total_matches": 14,
-    "average_goals": 8.9,
-    "last_tournament_date": "2026-12-03",
+    "total_matches": 15,
+    "average_goals": 8.3,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
-      "current_fail_streak": 2,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
-      "flagged_for_review": false
+      "current_fail_streak": 3,
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "flagged_for_review": true
     }
   },
   "hosain": {
@@ -2052,12 +2052,12 @@
   "villain1380": {
     "display_name": "Villain1380",
     "total_goals": 292,
-    "total_matches": 12,
-    "average_goals": 24.3,
-    "last_tournament_date": "2026-12-04",
+    "total_matches": 13,
+    "average_goals": 22.5,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 289,
-    "total_matches": 14,
-    "average_goals": 20.6,
-    "last_tournament_date": "2026-12-04",
+    "total_goals": 306,
+    "total_matches": 15,
+    "average_goals": 20.4,
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-04_league_of_legend",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
@@ -2552,12 +2552,12 @@
   "сп_айк": {
     "display_name": "сп_айк",
     "total_goals": 0,
-    "total_matches": 1,
+    "total_matches": 2,
     "average_goals": 0,
-    "last_tournament_date": "2026-12-01",
+    "last_tournament_date": "2026-12-06",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-12-01_rivals_fc",
+      "current_fail_streak": 2,
+      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
       "flagged_for_review": false
     }
   },
