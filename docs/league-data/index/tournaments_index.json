@@ -340,5 +340,14 @@
     "opponent_total_goals": 86,
     "result": "win",
     "status": "complete"
+  },
+  "2026-12-06_oti_super_league": {
+    "date": "2026-12-06",
+    "timestamp": 1796557246462,
+    "opponent_league": "OTi Super League",
+    "our_total_goals": 110,
+    "opponent_total_goals": 99,
+    "result": "win",
+    "status": "complete"
   }
 }
