@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1097,
-    "total_matches": 38,
-    "average_goals": 28.9,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 1124,
+    "total_matches": 39,
+    "average_goals": 28.8,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 826,
-    "total_matches": 34,
+    "total_goals": 849,
+    "total_matches": 35,
     "average_goals": 24.3,
-    "last_tournament_date": "2026-12-06",
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
@@ -205,14 +205,14 @@
   },
   "mike": {
     "display_name": "Mike",
-    "total_goals": 514,
-    "total_matches": 28,
-    "average_goals": 18.4,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 524,
+    "total_matches": 29,
+    "average_goals": 18.1,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
-      "current_fail_streak": 2,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
-      "flagged_for_review": false
+      "current_fail_streak": 3,
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "flagged_for_review": true
     }
   },
   "xxev1lxx": {
@@ -787,13 +787,13 @@
   },
   "l1onchik": {
     "display_name": "L1onchik",
-    "total_goals": 194,
-    "total_matches": 14,
-    "average_goals": 13.9,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 225,
+    "total_matches": 15,
+    "average_goals": 15,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
@@ -2051,13 +2051,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 292,
-    "total_matches": 13,
-    "average_goals": 22.5,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 322,
+    "total_matches": 14,
+    "average_goals": 23,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 306,
-    "total_matches": 15,
-    "average_goals": 20.4,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 320,
+    "total_matches": 16,
+    "average_goals": 20,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
-      "current_fail_streak": 1,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
@@ -2552,13 +2552,13 @@
   "сп_айк": {
     "display_name": "сп_айк",
     "total_goals": 0,
-    "total_matches": 2,
+    "total_matches": 3,
     "average_goals": 0,
-    "last_tournament_date": "2026-12-06",
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
-      "current_fail_streak": 2,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
-      "flagged_for_review": false
+      "current_fail_streak": 3,
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "flagged_for_review": true
     }
   },
   "islam": {
@@ -2624,12 +2624,12 @@
   "cliking": {
     "display_name": "cliking",
     "total_goals": 21,
-    "total_matches": 1,
-    "average_goals": 21,
-    "last_tournament_date": "2026-12-03",
+    "total_matches": 2,
+    "average_goals": 10.5,
+    "last_tournament_date": "2026-12-08",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
       "flagged_for_review": false
     }
   },
