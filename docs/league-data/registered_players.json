@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T19:39:48.539Z",
+  "lastUpdated": "2026-12-09T10:27:03.451Z",
   "registrations": {
     "doxibero": {
       "player_id": "doxibero",
@@ -167,7 +167,7 @@
     }
   },
   "current_checkin": {
-    "active": true,
+    "active": false,
     "openedAt": 1796758788539,
     "expiresAt": 1796762388539,
     "durationMinutes": 60,
@@ -178,6 +178,6 @@
   "fcm_intel": {
     "postedCodes": [],
     "postedPlayers": [],
-    "lastChecked": "2026-12-08T19:39:04.091Z"
+    "lastChecked": "2026-12-09T10:27:03.451Z"
   }
 }
