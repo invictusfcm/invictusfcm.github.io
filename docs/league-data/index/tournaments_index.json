@@ -358,5 +358,14 @@
     "opponent_total_goals": 121,
     "result": "win",
     "status": "complete"
+  },
+  "2026-12-09_free_palestine": {
+    "date": "2026-12-09",
+    "timestamp": 1796847294012,
+    "opponent_league": "FREE PALESTINE \"",
+    "our_total_goals": 214,
+    "opponent_total_goals": 192,
+    "result": "win",
+    "status": "complete"
   }
 }
