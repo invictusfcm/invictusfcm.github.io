@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1124,
-    "total_matches": 39,
+    "total_goals": 1153,
+    "total_matches": 40,
     "average_goals": 28.8,
-    "last_tournament_date": "2026-12-08",
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 849,
-    "total_matches": 35,
-    "average_goals": 24.3,
-    "last_tournament_date": "2026-12-08",
+    "total_goals": 881,
+    "total_matches": 36,
+    "average_goals": 24.5,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   },
@@ -206,12 +206,12 @@
   "mike": {
     "display_name": "Mike",
     "total_goals": 524,
-    "total_matches": 29,
-    "average_goals": 18.1,
-    "last_tournament_date": "2026-12-08",
+    "total_matches": 30,
+    "average_goals": 17.5,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
-      "current_fail_streak": 3,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "current_fail_streak": 4,
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": true
     }
   },
@@ -787,13 +787,13 @@
   },
   "l1onchik": {
     "display_name": "L1onchik",
-    "total_goals": 225,
-    "total_matches": 15,
-    "average_goals": 15,
-    "last_tournament_date": "2026-12-08",
+    "total_goals": 260,
+    "total_matches": 16,
+    "average_goals": 16.3,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   },
@@ -1651,14 +1651,14 @@
   },
   "oxytraa": {
     "display_name": "oxytraa",
-    "total_goals": 125,
-    "total_matches": 15,
-    "average_goals": 8.3,
-    "last_tournament_date": "2026-12-06",
+    "total_goals": 149,
+    "total_matches": 16,
+    "average_goals": 9.3,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
-      "current_fail_streak": 3,
-      "last_evaluated_tournament_id": "2026-12-06_oti_super_league",
-      "flagged_for_review": true
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "flagged_for_review": false
     }
   },
   "hosain": {
@@ -2051,13 +2051,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 322,
-    "total_matches": 14,
-    "average_goals": 23,
-    "last_tournament_date": "2026-12-08",
+    "total_goals": 358,
+    "total_matches": 15,
+    "average_goals": 23.9,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 320,
-    "total_matches": 16,
-    "average_goals": 20,
-    "last_tournament_date": "2026-12-08",
+    "total_goals": 349,
+    "total_matches": 17,
+    "average_goals": 20.5,
+    "last_tournament_date": "2026-12-09",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   },
@@ -2846,6 +2846,18 @@
     "eligibility_streak": {
       "current_fail_streak": 1,
       "last_evaluated_tournament_id": "2026-12-03_russkie_medvedi",
+      "flagged_for_review": false
+    }
+  },
+  "cgcxi7": {
+    "display_name": "CGCXI7",
+    "total_goals": 29,
+    "total_matches": 1,
+    "average_goals": 29,
+    "last_tournament_date": "2026-12-09",
+    "eligibility_streak": {
+      "current_fail_streak": 0,
+      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
       "flagged_for_review": false
     }
   }
