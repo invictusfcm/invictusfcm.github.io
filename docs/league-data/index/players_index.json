@@ -29,25 +29,25 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1153,
-    "total_matches": 40,
-    "average_goals": 28.8,
-    "last_tournament_date": "2026-12-09",
+    "total_goals": 1185,
+    "total_matches": 41,
+    "average_goals": 28.9,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
   "doxibero": {
     "display_name": "DOXIBERO",
-    "total_goals": 18,
-    "total_matches": 1,
-    "average_goals": 18,
-    "last_tournament_date": "2026-11-25",
+    "total_goals": 39,
+    "total_matches": 2,
+    "average_goals": 19.5,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-11-25_warriors_romania",
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 881,
-    "total_matches": 36,
-    "average_goals": 24.5,
-    "last_tournament_date": "2026-12-09",
+    "total_goals": 903,
+    "total_matches": 37,
+    "average_goals": 24.4,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -788,12 +788,12 @@
   "l1onchik": {
     "display_name": "L1onchik",
     "total_goals": 260,
-    "total_matches": 16,
-    "average_goals": 16.3,
-    "last_tournament_date": "2026-12-09",
+    "total_matches": 17,
+    "average_goals": 15.3,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -1651,13 +1651,13 @@
   },
   "oxytraa": {
     "display_name": "oxytraa",
-    "total_goals": 149,
-    "total_matches": 16,
-    "average_goals": 9.3,
-    "last_tournament_date": "2026-12-09",
+    "total_goals": 164,
+    "total_matches": 17,
+    "average_goals": 9.6,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
-      "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "current_fail_streak": 1,
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -2051,13 +2051,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 358,
-    "total_matches": 15,
-    "average_goals": 23.9,
-    "last_tournament_date": "2026-12-09",
+    "total_goals": 390,
+    "total_matches": 16,
+    "average_goals": 24.4,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 349,
-    "total_matches": 17,
-    "average_goals": 20.5,
-    "last_tournament_date": "2026-12-09",
+    "total_goals": 377,
+    "total_matches": 18,
+    "average_goals": 20.9,
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-09_free_palestine",
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": false
     }
   },
@@ -2552,12 +2552,12 @@
   "сп_айк": {
     "display_name": "сп_айк",
     "total_goals": 0,
-    "total_matches": 3,
+    "total_matches": 4,
     "average_goals": 0,
-    "last_tournament_date": "2026-12-08",
+    "last_tournament_date": "2026-12-11",
     "eligibility_streak": {
-      "current_fail_streak": 3,
-      "last_evaluated_tournament_id": "2026-12-08_hooligans_latam",
+      "current_fail_streak": 4,
+      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
       "flagged_for_review": true
     }
   },
