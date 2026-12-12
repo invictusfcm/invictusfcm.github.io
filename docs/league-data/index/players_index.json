@@ -29,13 +29,13 @@
   },
   "roxtover": {
     "display_name": "ROXTOVER",
-    "total_goals": 1185,
-    "total_matches": 41,
-    "average_goals": 28.9,
-    "last_tournament_date": "2026-12-11",
+    "total_goals": 1217,
+    "total_matches": 42,
+    "average_goals": 29,
+    "last_tournament_date": "2026-12-12",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
+      "last_evaluated_tournament_id": "2026-12-12_trextricon",
       "flagged_for_review": false
     }
   },
@@ -81,13 +81,13 @@
   },
   "mohamed_osama": {
     "display_name": "Mohamed_Osama",
-    "total_goals": 903,
-    "total_matches": 37,
+    "total_goals": 929,
+    "total_matches": 38,
     "average_goals": 24.4,
-    "last_tournament_date": "2026-12-11",
+    "last_tournament_date": "2026-12-12",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
+      "last_evaluated_tournament_id": "2026-12-12_trextricon",
       "flagged_for_review": false
     }
   },
@@ -2051,13 +2051,13 @@
   },
   "villain1380": {
     "display_name": "Villain1380",
-    "total_goals": 390,
-    "total_matches": 16,
-    "average_goals": 24.4,
-    "last_tournament_date": "2026-12-11",
+    "total_goals": 421,
+    "total_matches": 17,
+    "average_goals": 24.8,
+    "last_tournament_date": "2026-12-12",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
+      "last_evaluated_tournament_id": "2026-12-12_trextricon",
       "flagged_for_review": false
     }
   },
@@ -2147,13 +2147,13 @@
   },
   "arnur": {
     "display_name": "Arnur",
-    "total_goals": 377,
-    "total_matches": 18,
-    "average_goals": 20.9,
-    "last_tournament_date": "2026-12-11",
+    "total_goals": 392,
+    "total_matches": 19,
+    "average_goals": 20.6,
+    "last_tournament_date": "2026-12-12",
     "eligibility_streak": {
       "current_fail_streak": 0,
-      "last_evaluated_tournament_id": "2026-12-11_hungari_royal",
+      "last_evaluated_tournament_id": "2026-12-12_trextricon",
       "flagged_for_review": false
     }
   },
