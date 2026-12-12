@@ -376,5 +376,14 @@
     "opponent_total_goals": 252,
     "result": "loss",
     "status": "complete"
+  },
+  "2026-12-12_trextricon": {
+    "date": "2026-12-12",
+    "timestamp": 1797077549360,
+    "opponent_league": "Trextricon",
+    "our_total_goals": 104,
+    "opponent_total_goals": 130,
+    "result": "loss",
+    "status": "complete"
   }
 }
