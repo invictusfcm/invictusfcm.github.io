@@ -1,0 +1,47 @@
+{
+  "id": "2026-12-12_trextricon",
+  "tournament_id": "2026-12-12_trextricon",
+  "date": "2026-12-12",
+  "timestamp": 1797077549360,
+  "opponent_league": "Trextricon",
+  "our_total_goals": 104,
+  "opponent_total_goals": 130,
+  "result": "loss",
+  "status": "complete",
+  "total_turns_played": 12,
+  "max_possible_turns": 12,
+  "matches": [
+    {
+      "board_order": 1,
+      "player_id": "villain1380",
+      "player_display_name": "Villain1380",
+      "ovr": 129,
+      "goals_for": 31,
+      "turns_played": 3
+    },
+    {
+      "board_order": 2,
+      "player_id": "arnur",
+      "player_display_name": "Arnur",
+      "ovr": 127,
+      "goals_for": 15,
+      "turns_played": 3
+    },
+    {
+      "board_order": 3,
+      "player_id": "mohamed_osama",
+      "player_display_name": "Mohamed_Osama",
+      "ovr": 127,
+      "goals_for": 26,
+      "turns_played": 3
+    },
+    {
+      "board_order": 4,
+      "player_id": "roxtover",
+      "player_display_name": "ROXTOVER",
+      "ovr": 126,
+      "goals_for": 32,
+      "turns_played": 3
+    }
+  ]
+}
